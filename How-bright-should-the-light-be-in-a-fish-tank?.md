@@ -4,7 +4,7 @@ Aquarium lighting is often overlooked when setting up a new fish tank. However, 
 
 There are many benefits to having light in a fish tank. For one, it helps the fish to see better. In addition, it can also help to prevent algae growth and keep the water clean.
  
-Another benefit of having light in a fish tank is that it can make the fish feel more comfortable. When the tank is dark, the fish may feel anxious and stressed. However, when there is light, they can see their surroundings and feel more relaxed and more info here [Aquarium Wolf](https://aquariumwolf.com/)
+Another benefit of having light in a fish tank is that it can make the fish feel more comfortable. When the tank is dark, the fish may feel anxious and stressed. However, when there is light, they can see their surroundings and feel more relaxed and more info here [Aquarium WOW](https://aquariumwow.com/)
  
 Lastly, light can also help to show off the fish’s colors. When the light shines on them, their colors will become more vibrant and beautiful. This can be a great way to add some extra decoration to your tank.
  
