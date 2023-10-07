@@ -11,7 +11,7 @@ Lastly, light can also help to show off the fish’s colors. When the light shin
 ## The Perfect Amount of Light for A Fish Tank
 
 A fish tank is a great addition to any home. It can provide hours of enjoyment and relaxation, and it can also help to improve the air quality in your home. But one of the most important things to consider when setting up a fish tank is the lighting.
- 
+
 The type of light you use in your fish tank will determine how well your plants will grow, how much algae will grow, and how brightly your fish will shine. There are a few different options when it comes to lighting a fish tank, and each has its own benefits and drawbacks.
  
 ## Too Much Light in A Fish Tank
